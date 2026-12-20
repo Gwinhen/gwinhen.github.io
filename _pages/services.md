@@ -7,10 +7,22 @@ permalink: /awards/
 * Program Chair / Organizer
     - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">LLMSC</span>&nbsp;
         ICSE 2027 Workshop on [Large Language Model Supply Chain Analysis](https://llmsc.github.io/)
+    - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">SiMLA</span>&nbsp;
+        ACNS 2027 Workshop on [Security in Machine Learning and its Applications](https://simla-acns.github.io/simla2027/)
     - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">AISCC</span>&nbsp;
         NDSS 2024 Workshop on [AI System with Confidential Computing](https://sites.google.com/view/aiscc2024/home?authuser=1)
     - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">BANDS</span>&nbsp;
         ICLR 2023 Workshop on [Backdoor Attacks and Defenses in Machine Learning](https://iclr23-bands.github.io)
+<br/><br/>
+
+* Program Vice Chair
+    - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">USENIX</span>&nbsp;
+        USENIX Security Symposium: `2027`
+<br/><br/>
+
+* Associate Track Chair
+    - <span class="badge align-middle" style="min-width:75px;background-color:#4b515dcd">CCS</span>&nbsp;
+        ACM Conference on Computer and Communications Security: `2027`
 <br/><br/>
 
 * Senior Program Committee

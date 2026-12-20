@@ -13,7 +13,13 @@
 "NDSS":
   color: "#f95150cb"
 
+"SaTML":
+  color: "#f95150cb"
+
 "ACSAC":
+  color: "#f95150cb"
+
+"AsiaCCS":
   color: "#f95150cb"
 
 "TIFS":
@@ -55,6 +61,9 @@
 "EACL":
   color: "#5f8ceecb"
 
+"AAAI Workshop":
+  color: "#5f8ceecb"
+
 "ICSE":
   color: "#887b77cb"
 
@@ -68,6 +77,9 @@
   color: "#887b77cb"
 
 "CAIN":
+  color: "#887b77cb"
+
+"ICSE SEIP":
   color: "#887b77cb"
 
 "FSE Workshop":

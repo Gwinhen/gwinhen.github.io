@@ -16,20 +16,23 @@ permalink: /students/
 </ul>
 
 
-<h5>Master</h5>
+<!-- <h5>Master</h5>
 <ul style="line-height:2; margin-bottom:15px;">
     <li>Syeda Mishra Saiara</li>
-</ul>
+</ul> -->
 
 
 <h5>Undergrad</h5>
 <ul style="line-height:2; margin-bottom:15px;">
     <li>Johnny Song</li>
+    <li>Ethan Laynor</li>
+    <li>Haoquan Wang</li>
 </ul>
 
 
 <h5>Alumni</h5>
 <ul style="line-height:2; margin-bottom:15px;">
+    <li>Syeda Mishra Saiara</li>
     <li>Jaibir Sandhu (BS'26), MS at Georgia Tech</li>
     <li>Melissa Umble (BS'26), SoFi</li>
     <li>Leo Yu (UG'25), BS at NYU</li>
